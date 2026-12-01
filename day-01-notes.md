@@ -3,8 +3,6 @@
 **Program:** 45-Day AI Builder Program  
 **Focus:** Development setup, machine-learning foundations, shell basics, linear algebra, and internet fundamentals.
 
-> These notes summarize the topics listed in the Day 1 learning path. Add your own examples or corrections as you review them.
-
 ## 1. Machine-learning foundations
 
 Machine learning uses data to fit a model that can make predictions or identify patterns. In supervised learning, examples include inputs and known target outputs; the model learns a relationship from those examples.
